@@ -9,4 +9,4 @@ const juegoSchema = new mongoose.Schema({
   imagen: { type: String, default: "" } // 🔥 URL de imagen
 });
 
-export default mongoose.model("Juego.", juegoSchema);
+export default mongoose.model("Juego", juegoSchema);
